@@ -10,7 +10,7 @@ tags:
   - AI
   - 하우스뷰
   - 포트폴리오
-last_modified_at: 2026-11-26T22:37:00+09:00
+last_modified_at: 2026-11-26T22:44:00+09:00
 toc: true
 toc_sticky: true
 header:
@@ -110,7 +110,7 @@ AI 산업을 하나의 파이프라인으로 그렸다. 왼쪽에서 들어온 �
 
 - **Amundi (Amundi Investment Institute)**: [*2027 Global Investment Outlook: The Price of Power*](https://research-center.amundi.com/article/2027-investment-outlook)
 - **Goldman Sachs (Goldman Sachs Research)**: [*Global Equity Strategy Outlook: Finding Value in Growth*](https://www.goldmansachs.com/insights/goldman-sachs-research/global-equity-strategy-outlook-finding-value-in-growth)
-- **J.P. Morgan (J.P. Morgan Asset Management)**: [*2027 Year-Ahead Investment Outlook: Finding Balance in a Moderating Economic Environment*](https://am.jpmorgan.com/hk/en/asset-management/liq/insights/market-insights/market-updates/bulletins/market-outlook-2027/)
+- **J.P. Morgan (J.P. Morgan Asset Management)**: [*Market Outlook 2027: A year to stay BID*](https://am.jpmorgan.com/hk/en/asset-management/liq/insights/market-insights/market-updates/bulletins/market-outlook-2027/)
 - **BNP Paribas (BNP Paribas Asset Management)**: [*Investment Outlook 2027: Testing Resilience*](https://www.bnpparibas-am.com/en/investment-outlook-2027/)
 - **UBS (UBS Global Wealth Management, CIO)**: [*Year Ahead 2027: Sustaining resilience*](https://www.ubs.com/global/en/wealthmanagement/insights/year-ahead-registration.html) *(공식 등록 페이지에서 열람·다운로드)*
 
