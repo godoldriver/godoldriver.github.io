@@ -5,5 +5,78 @@ search: false
 
 @charset "utf-8";
 
+$sans-serif: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+$sans-serif-narrow: $sans-serif;
+
+$background-color: #faf9f6;
+$text-color: #2b2927;
+$muted-text-color: #5f5b55;
+$primary-color: #5c4d3c;
+$footer-background-color: #3d352e;
+$link-color: #4a3f35;
+$border-color: mix(#fff, #5f5b55, 78%);
+
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
 @import "minimal-mistakes"; // main partials
+
+body {
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+code,
+pre {
+  word-break: normal;
+  overflow-wrap: normal;
+}
+
+.entries-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.75rem 1.5rem;
+
+  @include breakpoint($small) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  @include breakpoint($medium) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .grid__item {
+    float: none;
+    width: auto;
+    margin: 0;
+    clear: none;
+
+    &:nth-child(n) {
+      clear: none;
+      margin-inline-start: 0;
+    }
+
+    .archive__item-teaser {
+      aspect-ratio: 16 / 10;
+      max-height: none;
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    }
+
+    .page__meta-sep {
+      display: inline;
+
+      &::before {
+        display: inline;
+        content: "\00b7";
+        padding-inline: 0.35em;
+      }
+    }
+
+    .archive__item-excerpt {
+      display: block;
+    }
+  }
+}
