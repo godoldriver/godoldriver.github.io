@@ -16,6 +16,7 @@ minimal_mistakes_skin    : "air" # "air", "aqua", "contrast", "dark", "dirt", "n
 
 # Site Settings
 locale                   : "ko-KR"
+date_format              : "%Y.%m.%d"
 direction                : # "ltr" (default), "rtl" # set the direction of the page
 title                    : "틈틈이 틈을 틈"
 title_separator          : "-"
